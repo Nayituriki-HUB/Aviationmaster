@@ -1,0 +1,6 @@
+{
+  "name": "Aviation Master",
+  "description": "A thrilling aviation-themed trivia game. Register and log in to save your progress. Guess aircraft from generated images, select your difficulty, earn SkyCredits for correct answers, and use them to buy hints for challenging questions.",
+  "requestFramePermissions": [],
+  "prompt": "make login and registration"
+}
